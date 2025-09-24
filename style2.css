@@ -1,0 +1,174 @@
+body {
+  background-color: #000;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px; /* ลดจาก 50px */
+  gap: 10px; /* ลดจาก 40px */
+  min-height: 100vh;
+}
+
+/* ===== กล่องค้นหา ===== */
+.search-container {
+  width: 600px;
+  margin: 20px 0;
+  padding: 30px;
+  border: 2px solid #ffd700;
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  box-shadow: 0 0 20px #ffd700;
+}
+
+.search-container h2 {
+  color: #ffd700;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.search-box {
+  display: flex;
+  border: 2px solid #ffd700;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px 20px;
+  background: #000;
+  color: #fff;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  background: #ffd700;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+}
+
+.section-box {
+  background-color: #000;
+  border: 3px solid gold;
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+}
+
+.section-title {
+  color: gold;
+  margin: 0 0 20px 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.member-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.member-list {
+  width: 600px;
+  padding: 30px;
+  border: 3px solid gold;
+  border-radius: 20px;
+  background: rgba(0,0,0,0.85);
+  box-shadow: 0 0 25px rgba(255, 204, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.member {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.member:last-child {
+  border-bottom: none;
+}
+
+.member-logo {
+  width: 60px;
+  height: 60px;
+  margin-right: 20px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2px solid gold;
+  box-shadow: 0 0 8px rgba(255,204,0,0.7);
+}
+
+.member-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.member-info h2 {
+  color: #fff;
+  font-size: 22px;
+  margin: 0 0 6px 0;
+  text-shadow: 0 0 6px rgba(255,255,255,0.4);
+}
+
+.member-info a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 4px 8px;
+  border: 1px solid gold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.member-info a:hover {
+  background: gold;
+  color: #000;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px; /* เพิ่มระยะห่างซ้ายขวา */
+}
+
+
+
+.pagination button {
+  padding: 8px 16px;
+  border: 2px solid gold;
+  border-radius: 8px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: gold;
+  color: #000;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+#pageInfo {
+  font-size: 16px;
+  color: #fff;
+}
